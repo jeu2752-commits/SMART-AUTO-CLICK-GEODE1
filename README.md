@@ -12,7 +12,7 @@ Prototype de mod Geode pour Geometry Dash (Windows).
 Après un push, ouvre l'onglet **Actions**, sélectionne **Build Geode Mod**, puis télécharge l'artefact Windows lorsque le workflow a terminé avec succès.
 
 ## Compatibilité
-Le manifeste actuel cible Geode v5.0.0 et Geometry Dash Windows 2.2081. Il faudra adapter ces versions si ton installation est différente.
+Le manifeste actuel cible Geode v5.10.1 et Geometry Dash Windows 2.2081. Il faudra adapter ces versions si ton installation est différente.
 
 ## Développement
 Le comportement de correction du timing demande une logique de prédiction et des tests en jeu. Aucun clic n'est modifié par cette version.
