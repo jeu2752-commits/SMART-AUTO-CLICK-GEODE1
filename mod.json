@@ -1,0 +1,27 @@
+{
+  "geode": "v5.0.0",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "jeu2752.smart-auto-click",
+  "name": "Smart Auto Click",
+  "version": "v0.1.0",
+  "developer": "jeu2752-commits",
+  "description": "Experimental input-timing assist prototype for Geometry Dash.",
+  "settings": {
+    "assist-enabled": {
+      "name": "Enable assist prototype",
+      "description": "Reserved for the experimental timing-assist implementation. Does not alter gameplay yet.",
+      "type": "bool",
+      "default": false
+    },
+    "timing-window-ms": {
+      "name": "Timing window (ms)",
+      "description": "Prototype configuration value; not yet connected to gameplay.",
+      "type": "int",
+      "default": 30,
+      "min": 1,
+      "max": 150
+    }
+  }
+}
