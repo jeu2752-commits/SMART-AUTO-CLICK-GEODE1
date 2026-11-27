@@ -10,7 +10,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: geode-sdk/build-geode-mod-docker@v1
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
         with:
-          target: win
-          upload: true
+          sdk: given
+          target: Win64
+
+      - name: Upload .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Smart-Auto-Click-Windows
+          path: ${{ steps.build.outputs.build-output }}
