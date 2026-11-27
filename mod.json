@@ -5,21 +5,21 @@
   },
   "id": "jeu2752.smart-auto-click",
   "name": "Smart Auto Click",
-  "version": "v0.1.0",
+  "version": "v0.1.1",
   "developer": "jeu2752-commits",
-  "description": "Experimental input-timing assist prototype for Geometry Dash.",
+  "description": "Experimental early-jump input buffer for Geometry Dash. Buffers eligible airborne jump presses briefly.",
   "settings": {
     "assist-enabled": {
-      "name": "Enable assist prototype",
-      "description": "Reserved for the experimental timing-assist implementation. Does not alter gameplay yet.",
+      "name": "Enable Smart Auto Click",
+      "description": "Enable the experimental early-jump buffer. This does not correct late clicks or every game mode.",
       "type": "bool",
-      "default": false
+      "default": true
     },
     "timing-window-ms": {
-      "name": "Timing window (ms)",
-      "description": "Prototype configuration value; not yet connected to gameplay.",
+      "name": "Input buffer window (ms)",
+      "description": "Maximum time an early airborne jump press is kept before it expires.",
       "type": "int",
-      "default": 30,
+      "default": 50,
       "min": 1,
       "max": 150
     }
